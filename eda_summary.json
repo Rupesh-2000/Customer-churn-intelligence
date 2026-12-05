@@ -1,0 +1,358 @@
+{
+  "overall": {
+    "total_customers": 7043,
+    "churned_customers": 1869,
+    "retained_customers": 5174,
+    "overall_churn_rate_pct": 26.54,
+    "avg_monthly_charges": 64.76,
+    "median_monthly_charges": 70.35,
+    "avg_tenure_months": 32.4,
+    "median_tenure_months": 29.0
+  },
+  "churn_by_gender": [
+    {
+      "gender": "Female",
+      "Customers": 3488,
+      "Churned": 939,
+      "ChurnRate": 0.26920871559633025,
+      "AvgMonthlyCharges": 65.2,
+      "AvgTenure": 32.2,
+      "ChurnRatePct": 26.92
+    },
+    {
+      "gender": "Male",
+      "Customers": 3555,
+      "Churned": 930,
+      "ChurnRate": 0.2616033755274262,
+      "AvgMonthlyCharges": 64.33,
+      "AvgTenure": 32.5,
+      "ChurnRatePct": 26.16
+    }
+  ],
+  "churn_by_contract": [
+    {
+      "Contract": "Month-to-month",
+      "Customers": 3875,
+      "Churned": 1655,
+      "ChurnRate": 0.4270967741935484,
+      "AvgMonthlyCharges": 66.4,
+      "AvgTenure": 18.0,
+      "ChurnRatePct": 42.71
+    },
+    {
+      "Contract": "One year",
+      "Customers": 1473,
+      "Churned": 166,
+      "ChurnRate": 0.11269517990495587,
+      "AvgMonthlyCharges": 65.05,
+      "AvgTenure": 42.0,
+      "ChurnRatePct": 11.27
+    },
+    {
+      "Contract": "Two year",
+      "Customers": 1695,
+      "Churned": 48,
+      "ChurnRate": 0.02831858407079646,
+      "AvgMonthlyCharges": 60.77,
+      "AvgTenure": 56.7,
+      "ChurnRatePct": 2.83
+    }
+  ],
+  "churn_by_tenure": [
+    {
+      "TenureBucket": "0-12 Months",
+      "Customers": 2186,
+      "Churned": 1037,
+      "ChurnRate": 0.47438243366880145,
+      "AvgMonthlyCharges": 56.1,
+      "AvgTenure": 4.7,
+      "ChurnRatePct": 47.44
+    },
+    {
+      "TenureBucket": "13-24 Months",
+      "Customers": 1024,
+      "Churned": 294,
+      "ChurnRate": 0.287109375,
+      "AvgMonthlyCharges": 61.36,
+      "AvgTenure": 18.4,
+      "ChurnRatePct": 28.71
+    },
+    {
+      "TenureBucket": "25-48 Months",
+      "Customers": 1594,
+      "Churned": 325,
+      "ChurnRate": 0.2038895859473024,
+      "AvgMonthlyCharges": 65.93,
+      "AvgTenure": 36.2,
+      "ChurnRatePct": 20.39
+    },
+    {
+      "TenureBucket": "49+ Months",
+      "Customers": 2239,
+      "Churned": 213,
+      "ChurnRate": 0.09513175524787852,
+      "AvgMonthlyCharges": 73.95,
+      "AvgTenure": 63.0,
+      "ChurnRatePct": 9.51
+    }
+  ],
+  "churn_by_internet_service": [
+    {
+      "InternetService": "Fiber optic",
+      "Customers": 3096,
+      "Churned": 1297,
+      "ChurnRate": 0.4189276485788114,
+      "AvgMonthlyCharges": 91.5,
+      "AvgTenure": 32.9,
+      "ChurnRatePct": 41.89
+    },
+    {
+      "InternetService": "DSL",
+      "Customers": 2421,
+      "Churned": 459,
+      "ChurnRate": 0.1895910780669145,
+      "AvgMonthlyCharges": 58.1,
+      "AvgTenure": 32.8,
+      "ChurnRatePct": 18.96
+    },
+    {
+      "InternetService": "No",
+      "Customers": 1526,
+      "Churned": 113,
+      "ChurnRate": 0.07404980340760157,
+      "AvgMonthlyCharges": 21.08,
+      "AvgTenure": 30.5,
+      "ChurnRatePct": 7.4
+    }
+  ],
+  "churn_by_payment_method": [
+    {
+      "PaymentMethod": "Electronic check",
+      "Customers": 2365,
+      "Churned": 1071,
+      "ChurnRate": 0.4528541226215645,
+      "AvgMonthlyCharges": 76.26,
+      "AvgTenure": 25.2,
+      "ChurnRatePct": 45.29
+    },
+    {
+      "PaymentMethod": "Mailed check",
+      "Customers": 1612,
+      "Churned": 308,
+      "ChurnRate": 0.19106699751861042,
+      "AvgMonthlyCharges": 43.92,
+      "AvgTenure": 21.8,
+      "ChurnRatePct": 19.11
+    },
+    {
+      "PaymentMethod": "Bank transfer (automatic)",
+      "Customers": 1544,
+      "Churned": 258,
+      "ChurnRate": 0.16709844559585493,
+      "AvgMonthlyCharges": 67.19,
+      "AvgTenure": 43.7,
+      "ChurnRatePct": 16.71
+    },
+    {
+      "PaymentMethod": "Credit card (automatic)",
+      "Customers": 1522,
+      "Churned": 232,
+      "ChurnRate": 0.15243101182654403,
+      "AvgMonthlyCharges": 66.51,
+      "AvgTenure": 43.3,
+      "ChurnRatePct": 15.24
+    }
+  ],
+  "churn_by_monthly_charges": [
+    {
+      "MonthlyChargeTier": "High ($70-$95)",
+      "Customers": 2288,
+      "Churned": 849,
+      "ChurnRate": 0.37106643356643354,
+      "AvgMonthlyCharges": 82.5,
+      "AvgTenure": 30.5,
+      "ChurnRatePct": 37.11
+    },
+    {
+      "MonthlyChargeTier": "Premium (>$95)",
+      "Customers": 1295,
+      "Churned": 418,
+      "ChurnRate": 0.3227799227799228,
+      "AvgMonthlyCharges": 103.9,
+      "AvgTenure": 47.9,
+      "ChurnRatePct": 32.28
+    },
+    {
+      "MonthlyChargeTier": "Moderate ($35-$70)",
+      "Customers": 1725,
+      "Churned": 413,
+      "ChurnRate": 0.23942028985507247,
+      "AvgMonthlyCharges": 54.84,
+      "AvgTenure": 26.9,
+      "ChurnRatePct": 23.94
+    },
+    {
+      "MonthlyChargeTier": "Low (<$35)",
+      "Customers": 1735,
+      "Churned": 189,
+      "ChurnRate": 0.10893371757925072,
+      "AvgMonthlyCharges": 22.03,
+      "AvgTenure": 28.7,
+      "ChurnRatePct": 10.89
+    }
+  ],
+  "churn_by_senior_citizen": [
+    {
+      "SeniorCitizenLabel": "Senior Citizen",
+      "Customers": 1142,
+      "Churned": 476,
+      "ChurnRate": 0.4168126094570928,
+      "AvgMonthlyCharges": 79.82,
+      "AvgTenure": 33.3,
+      "ChurnRatePct": 41.68
+    },
+    {
+      "SeniorCitizenLabel": "Non-Senior",
+      "Customers": 5901,
+      "Churned": 1393,
+      "ChurnRate": 0.23606168446026096,
+      "AvgMonthlyCharges": 61.85,
+      "AvgTenure": 32.2,
+      "ChurnRatePct": 23.61
+    }
+  ],
+  "feature_associations": [
+    {
+      "Feature": "Contract",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.4098,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "tenure",
+      "Metric": "Pearson r",
+      "AssociationStrength": 0.3522,
+      "SignedCorrelation": -0.3522
+    },
+    {
+      "Feature": "TenureBucket",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.3481,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "OnlineSecurity",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.347,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "TechSupport",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.3425,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "InternetService",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.322,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "PaymentMethod",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.3027,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "OnlineBackup",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.2919,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "DeviceProtection",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.2811,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "StreamingMovies",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.2304,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "MonthlyChargeTier",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.2304,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "StreamingTV",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.2299,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "TotalCharges",
+      "Metric": "Pearson r",
+      "AssociationStrength": 0.1983,
+      "SignedCorrelation": -0.1983
+    },
+    {
+      "Feature": "MonthlyCharges",
+      "Metric": "Pearson r",
+      "AssociationStrength": 0.1934,
+      "SignedCorrelation": 0.1934
+    },
+    {
+      "Feature": "PaperlessBilling",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.1911,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "Dependents",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.1634,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "SeniorCitizen",
+      "Metric": "Pearson r",
+      "AssociationStrength": 0.1509,
+      "SignedCorrelation": 0.1509
+    },
+    {
+      "Feature": "SeniorCitizenLabel",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.15,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "Partner",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.1497,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "MultipleLines",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.0364,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "PhoneService",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.0,
+      "SignedCorrelation": NaN
+    },
+    {
+      "Feature": "gender",
+      "Metric": "Cram\u00e9r's V",
+      "AssociationStrength": 0.0,
+      "SignedCorrelation": NaN
+    }
+  ]
+}

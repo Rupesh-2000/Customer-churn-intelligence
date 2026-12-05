@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data & artifacts (keep structure via .gitkeep)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+models/*.joblib
+models/*.pkl
+reports/*.html
+reports/*.png
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

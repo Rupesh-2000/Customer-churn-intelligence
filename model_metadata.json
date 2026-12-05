@@ -1,0 +1,68 @@
+{
+  "best_model_name": "XGBoost",
+  "trained_at_utc": "2026-12-03T02:48:25.182783+00:00",
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_samples": 5634,
+  "test_samples": 1409,
+  "train_churn_rate": 0.2654,
+  "test_churn_rate": 0.2654,
+  "selection_criteria": "0.50 * ROC-AUC + 0.30 * Recall + 0.20 * F1-score",
+  "best_model_metrics": {
+    "model_name": "XGBoost",
+    "accuracy": 0.7573,
+    "precision": 0.5288,
+    "recall": 0.7861,
+    "f1_score": 0.6323,
+    "roc_auc": 0.8438,
+    "selection_score": 0.7842,
+    "confusion_matrix": [
+      [
+        773,
+        262
+      ],
+      [
+        80,
+        294
+      ]
+    ],
+    "cv_roc_auc_mean": 0.8452,
+    "cv_roc_auc_std": 0.0097
+  },
+  "feature_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "cleaning_report": {
+    "initial_rows": 7043,
+    "final_rows": 7043,
+    "duplicates_removed": 0,
+    "zero_tenure_total_charges_filled": 11,
+    "remaining_missing_values": 0
+  },
+  "load_warnings": [],
+  "metric_rationale": {
+    "Recall": "Measures the share of actual churners correctly flagged. High recall minimizes missed at-risk customers (False Negatives), which is critical because losing a customer costs substantially more than offering a retention incentive.",
+    "Precision": "Measures the share of flagged customers who would actually churn. Higher precision prevents wasting retention budgets and agent outreach on loyal customers (False Positives).",
+    "ROC-AUC": "Evaluates ranking quality across all probability thresholds independently of class imbalance, ensuring churn risk scores meaningfully separate high-risk from low-risk accounts.",
+    "Accuracy": "Alone can be misleading on imbalanced churn datasets (~73% retained vs ~27% churned), because predicting 'No Churn' for everyone still yields ~73% accuracy with 0% recall."
+  },
+  "xgboost_used": true
+}
